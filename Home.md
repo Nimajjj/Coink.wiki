@@ -24,5 +24,3 @@ Coink is a all-in one engine wrapped up in a C++ based add-on library for the Si
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/Nimajjj/Coink/blob/main/LICENSE.md) file for details
-
-Made with <3
