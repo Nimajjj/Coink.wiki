@@ -1,4 +1,4 @@
-# Welcome to the Coink wiki!
+# Welcome to the Coink wiki! [WIP]
 
 ![Coink logo](https://github.com/Nimajjj/Coink/blob/main/ressource/coink_256.png?raw=true)
 
