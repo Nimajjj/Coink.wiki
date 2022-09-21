@@ -165,3 +165,7 @@ End of the rendering and local loop.
 </tr>
 </table>
 
+<br>
+
+<img src="ressource/hello_coink.png" alt="coink logo" style="width:50%;">
+### Congrats !
