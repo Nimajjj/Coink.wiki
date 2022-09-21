@@ -7,3 +7,23 @@
 ### Installation
 
 ### Hello Coink !
+```
+#include "engine.h"
+
+int main(int argc, char** argv) {
+    Engine engine = {"Coink [DEMO] v0.1.1", 1280, 720, 60};
+    engine.DebugShowFPS();
+
+    bool should_quit = false;
+    while (!should_quit) {
+        engine.LoopBegin(should_quit);
+        engine.RenderBegin();
+
+        engine.RenderEnd();
+        engine.LoopEnd();
+    }
+
+    engine.Close();
+    return 0;
+}
+```
