@@ -7,6 +7,9 @@
 ### Installation
 
 ### Hello Coink !
+
+There goes the minimal code to open a windows and print a message with Coink.
+
 ```
 #include "engine.h"
 
@@ -18,12 +21,6 @@ int main(int argc, char** argv) {
         engine.LoopBegin(should_quit);
 
         engine.RenderBegin();
-        engine.Draw(
-            DRAW_FILL_RECT,
-            COLOR_RED,
-            255, 255,
-            500, 200
-        );
         engine.Print("Hello Coink!", 255, 255, 32);
         engine.RenderEnd();
 
@@ -34,4 +31,118 @@ int main(int argc, char** argv) {
     return 0;
 }
 ```
+
+<table>
+<tr>
+<th>
+CODE
+</th>
+
+<th>
+DESCRIPTION
+</th>
+</tr>
+<tr>
+<td>
+
+```c++
+Engine engine = {"Coink [DEMO] v0.1.1", 1280, 720, 60};
+```
+
+```c++
+// definition
+Engine(const std::string& wname, const int& w, const int& h, const int& fps = 60);
+```
+
+</td>
+<td>
+
+Instancing `Engine()` object which has all necessary methods for Coink engine.
+
+
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+```c++
+bool should_quit = false;
+while (!should_quit) {
+```
+
+</td>
+<td>
+
+Beginning of the main loop which is called every tick.
+One tick = (1/X) seconds where X is the max framerate defined when instancing Engine application.
+
+By default, it's called every 1/60FPS ≈ 0.0167 seconds.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+```c++
+engine.LoopBegin(should_quit);
+```
+
+</td>
+<td>
+Beginning of the logical loop, all logical stuff should be after that.
+It handles the closing of the window with the `should_quit` var.
+</td>
+</tr>
+
+<tr>
+<td>
+
+```c++
+engine.RenderBegin();
+```
+
+</td>
+<td>
+Rendering loop. Everything rendered before is cleared to prepare the screen to new rendering.
+All rendering stuff must be put between the `RenderBegin()` and `RenderEnd()`.
+</td>
+</tr>
+
+<tr>
+<td>
+
+```c++
+engine.Print("Hello Coink!", 255, 255, 32);
+```
+```c++
+// definition :
+void Print(const std::string& text, const int& x, const int& y, const int& size = 64);
+```
+
+</td>
+<td>
+
+Engine.Print is a utility function which print a message on screen.
+In this case it prints `Hello Coink!` at position (x: 255, y: 255) int font size 32;
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+```c++
+engine.RenderEnd();
+engine.LoopEnd();
+```
+
+</td>
+<td>
+End of the rendering and local loop.
+</td>
+</tr>
+</table>
 
