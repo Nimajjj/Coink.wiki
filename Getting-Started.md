@@ -1,5 +1,3 @@
-## Getting started [WIP]
-
 ### Prerequisites
 * All .dll needed can be found in the [./dependencies](https://github.com/Nimajjj/Coink/tree/main/dependencies) directory and must be put next to your executable in your build folder.
 * [SDL2](https://www.libsdl.org/), [SDL_image](https://wiki.libsdl.org/SDL_image/FrontPage), [SDL_ttf](https://www.libsdl.org/projects/old/SDL_ttf/) must be installed before any Coink usage.
