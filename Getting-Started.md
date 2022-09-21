@@ -12,14 +12,21 @@
 
 int main(int argc, char** argv) {
     Engine engine = {"Coink [DEMO] v0.1.1", 1280, 720, 60};
-    engine.DebugShowFPS();
 
     bool should_quit = false;
     while (!should_quit) {
         engine.LoopBegin(should_quit);
-        engine.RenderBegin();
 
+        engine.RenderBegin();
+        engine.Draw(
+            DRAW_FILL_RECT,
+            COLOR_RED,
+            255, 255,
+            500, 200
+        );
+        engine.Print("Hello Coink!", 255, 255, 32);
         engine.RenderEnd();
+
         engine.LoopEnd();
     }
 
@@ -27,3 +34,4 @@ int main(int argc, char** argv) {
     return 0;
 }
 ```
+
