@@ -5,10 +5,31 @@
 * [SDL2](https://www.libsdl.org/), [SDL_image](https://wiki.libsdl.org/SDL_image/FrontPage), [SDL_ttf](https://www.libsdl.org/projects/old/SDL_ttf/) must be installed before any Coink usage.
 
 ### Installation
+* Library build instruction [WIP]
+* Recommended project structure: 
+
+```
+.
+├──  build/
+│    └── *.dll
+├──  include/
+│    ├──  Coink/
+│    │    └── *.h
+│    └──  SDL2/
+│    │    └── *.h
+├──  lib/
+│    ├──  Coink/
+│    │    └── *.a
+│    └──  SDL2/
+│    │    └── *.a
+│    src/
+│    └── *.cpp
+└──  CMakeLists.txt
+```
 
 ### Hello Coink !
 
-There goes the minimal code to open a windows and print a message with Coink.
+Minimal code to open a windows and print a message with Coink.
 
 ```
 #include "engine.h"
