@@ -25,4 +25,8 @@ In long term my goal is to move Coink from SDL to OpenGL.
 
 
 ## License
+<<<<<<< HEAD
 This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/Nimajjj/Coink/blob/main/LICENSE.md) file for details.
+=======
+This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/Nimajjj/Coink/blob/main/LICENSE.md) file for details
+>>>>>>> 9093f654cde60df40cb39e954a6a22e5279b3c91
