@@ -1,9 +1,11 @@
-# Welcome to the Coink wiki! [WIP]
-![Coink logo](https://github.com/Nimajjj/Coink/blob/main/ressource/coink_256.png?raw=true)
+<img align="left" src="https://github.com/Nimajjj/Coink/blob/main/ressource/coink_256.png?raw=true" alt="coink logo">
 
+# Welcome to the Coink wiki!
 
-## Description
-Coink is a all-in one engine wrapped up in a C++ based add-on library for the Simple Direct Media (SDL) cross-platform API layer.
+Coink is a all-in one engine in an add-on library for the Simple Direct Media (SDL) cross-platform API layer.
+
+In long term my goal is to move Coink from SDL to OpenGL.
+<br><br>
 
 
 ## Features :
@@ -23,6 +25,4 @@ Coink is a all-in one engine wrapped up in a C++ based add-on library for the Si
 
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/Nimajjj/Coink/blob/main/LICENSE.md) file for details
-
-Made with <3
+This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/Nimajjj/Coink/blob/main/LICENSE.md) file for details.
