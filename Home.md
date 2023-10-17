@@ -15,7 +15,7 @@ In long term my goal is to move Coink from SDL to OpenGL.
 * Sprite animation
 * Particles system
 * Verlet integration based physics solver
-* More comming soon
+* More coming soon
 
 
 ## [Getting-Started](https://github.com/Nimajjj/Coink/wiki/Getting-Started)
